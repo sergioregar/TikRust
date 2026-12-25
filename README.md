@@ -33,9 +33,17 @@ Once released, official Windows builds will be published exclusively on the [Git
 - **TikTok LIVE Studio:** Must be installed locally on the same PC *(TikRust stages the required runtime components from your local installation and does not redistribute TikTok proprietary binaries)*
 - **Account:** A TikTok account with approved [TikTok LIVE PC access](https://tiktok.com/falcon/live_g/live_access_pc_apply/result/index.html?id=GL6399433079641606942&lang=en-US)
 
-## Feedback & Bug Reports
+## Feedback, Bug Reports & Community
 
-Because `v0.6.0` is still an early beta with many rough edges, bug reports and feedback are welcome through [GitHub Issues](https://github.com/sergioregar/TikRust/issues) once builds are available. When reporting a bug, please include:
+Because `v0.6.0` is still an early beta with many rough edges, bug reports and feature suggestions are very welcome via:
+
+- **GitHub Issues:** [github.com/sergioregar/TikRust/issues](https://github.com/sergioregar/TikRust/issues)
+- **Discord Community:** [discord.gg/e2adn4Gb2](https://discord.gg/e2adn4Gb2)
+  - `#report` — report bugs and issues
+  - `#req-feature` — request new features or improvements
+  - `#beta-release` — follow beta release updates
+
+When reporting a bug, please include:
 - TikRust version
 - Installed TikTok LIVE Studio version
 - Windows version and GPU model
