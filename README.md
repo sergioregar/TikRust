@@ -14,12 +14,12 @@ Lightweight native Windows broadcast client built in Rust (`egui` + Direct3D 11)
    - Updates to TikTok LIVE Studio or TikTok platform APIs may break TikRust without warning.
    - Using unofficial third-party broadcast clients may carry **account restriction or policy risks**. Use strictly at your own discretion and responsibility.
 
-## Editions
+## Highlights
 
-| Edition | Canvas | Highlights |
-| --- | --- | --- |
-| **TikRust Studio** | Dual Canvas (`16:9` + `9:16`) | Full scene compositor (Display, Game, Window, Camera, Capture Card, Browser, Image, Media, Text, Mobile Cast), Audio Mixer, real-time Live Chat & detached chat window, Live Monitor metrics, OBS Virtual Camera, and Web Remote. |
-| **TikRust Lite** | Single Canvas (`16:9` or `9:16`) | Streamlined, lighter build with the 5 core sources (Display, Game, Window, Image, Text) for lower RAM/GPU overhead. |
+- **Native Rust UI (`egui` + Direct3D 11):** Lower memory and CPU overhead than the official Electron/Chromium interface.
+- **Dual Canvas (`16:9` + `9:16`):** Landscape and portrait scene composition with real-time preview.
+- **Scene & Source Support:** Display, Game, Window, Camera, Capture Card, Browser, Image, Media, Text, Mobile Cast, and more.
+- **Audio Mixer & Broadcast Tools:** Built-in Audio Mixer, real-time Live Chat (with detached chat window), Live Monitor metrics, OBS Virtual Camera, and Web Remote.
 
 ## Download
 
@@ -36,7 +36,7 @@ Once released, official Windows builds will be published exclusively on the [Git
 ## Feedback & Bug Reports
 
 Because `v0.6.0` is still an early beta with many rough edges, bug reports and feedback are welcome through [GitHub Issues](https://github.com/sergioregar/TikRust/issues) once builds are available. When reporting a bug, please include:
-- Edition (**TikRust Studio** or **TikRust Lite**) and app version
+- TikRust version
 - Installed TikTok LIVE Studio version
 - Windows version and GPU model
 - Steps to reproduce the issue
