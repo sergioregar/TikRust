@@ -14,9 +14,10 @@ Lightweight native Windows broadcast client built in Rust (`egui` + Direct3D 11)
 
 ## Download
 
-| Platform | Version | Package |
-| --- | --- | --- |
-| Windows 10/11 (64-bit) | `v0.7.0` | [TikRust-Studio-v0.7.0-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.7.0/TikRust-Studio-v0.7.0-win64.zip) |
+| Platform | Download |
+| --- | --- |
+| Windows 10/11 (64-bit) | [TikRust-Studio-v0.7.0-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.7.0/TikRust-Studio-v0.7.0-win64.zip) |
+| Linux | Coming soon |
 
 Check the [Releases](https://github.com/sergioregar/TikRust/releases) page for release notes, SHA-256 checksums, and older versions.
 
