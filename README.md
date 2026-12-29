@@ -2,12 +2,12 @@
 
 Lightweight native Windows broadcast client built in Rust (`egui` + Direct3D 11) that runs on top of your locally installed **TikTok LIVE Studio** runtime without launching the full official Electron interface.
 
-> **Current Version:** `v0.8.5` (Early Beta, WIP)  
+> **Current Version:** `v0.8.6` (Early Beta, WIP)  
 > **Note:** This public repository hosts official release builds, documentation, and issue tracking only. Source code is not published here.
 
 ## Before You Use
 
-1. **Early beta (`v0.8.5`).**  
+1. **Early beta (`v0.8.6`).**  
    TikRust is still under active development. Many features are unfinished, and there are still known and unknown bugs. Expect occasional crashes, UI glitches, or missing controls compared to the official TikTok LIVE Studio.
 2. **Unofficial third-party client.**  
    TikRust is an independent third-party frontend that uses the local **TikTok LIVE Studio** MediaSDK runtime already installed on your PC. It is not affiliated with, endorsed by, or supported by TikTok or ByteDance. Updates to TikTok LIVE Studio or platform APIs may break TikRust without warning, and using unofficial clients may carry account restriction or policy risks. Use at your own discretion and risk.
@@ -16,7 +16,7 @@ Lightweight native Windows broadcast client built in Rust (`egui` + Direct3D 11)
 
 | Platform | Download |
 | --- | --- |
-| Windows 10/11 (64-bit) | [TikRust-Studio-v0.8.5-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.5/TikRust-Studio-v0.8.5-win64.zip) |
+| Windows 10/11 (64-bit) | [TikRust-Studio-v0.8.6-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.6/TikRust-Studio-v0.8.6-win64.zip) |
 | Linux | Coming soon |
 
 Check the [Releases](https://github.com/sergioregar/TikRust/releases) page for release notes, SHA-256 checksums, and older versions.
@@ -24,7 +24,7 @@ Check the [Releases](https://github.com/sergioregar/TikRust/releases) page for r
 ### Quick Start
 
 1. Make sure official **TikTok LIVE Studio** is installed on your PC.
-2. Download and extract [TikRust-Studio-v0.8.5-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.5/TikRust-Studio-v0.8.5-win64.zip).
+2. Download and extract [TikRust-Studio-v0.8.6-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.6/TikRust-Studio-v0.8.6-win64.zip).
 3. Run **`TikRust Studio.exe`**.
 
 ## Highlights
@@ -42,7 +42,7 @@ Check the [Releases](https://github.com/sergioregar/TikRust/releases) page for r
 
 ## Feedback, Bug Reports & Community
 
-Since `v0.8.5` is still an early beta, bug reports and feature suggestions are welcome via:
+Since `v0.8.6` is still an early beta, bug reports and feature suggestions are welcome via:
 
 - **GitHub Issues:** [github.com/sergioregar/TikRust/issues](https://github.com/sergioregar/TikRust/issues)
 - **Discord:** [discord.gg/e2adn4Gb2](https://discord.gg/e2adn4Gb2)
