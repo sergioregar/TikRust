@@ -6,14 +6,14 @@
 > **TikRust is 100% FREE.**
 > There are no paid versions, license keys, paywalls, or subscriptions. Official builds are **only** distributed for free on this GitHub repository ([github.com/sergioregar/TikRust](https://github.com/sergioregar/TikRust)). If anyone is selling TikRust or charging for access, it is unofficial — do not pay for it.
 
-> **Current Version:** `v0.8.70` (Early Beta, WIP)  
+> **Current Version:** `v0.8.71` (Early Beta, WIP)  
 > **Note:** This public repository hosts official free release builds, documentation, and issue tracking only. Source code is not published here.
 
 ## Before You Use
 
 1. **100% Free Software.**  
    TikRust is completely free for everyone to download and use. Always verify downloads from this official Releases page and check the SHA-256 checksum.
-2. **Early beta (`v0.8.70`).**  
+2. **Early beta (`v0.8.71`).**  
    TikRust is still under active development. Many features are unfinished, and there are still known and unknown bugs. Expect occasional crashes, UI glitches, or missing controls compared to the official TikTok LIVE Studio.
 3. **Unofficial third-party client.**  
    TikRust is an independent third-party client. It is not affiliated with, endorsed by, or supported by TikTok or ByteDance. Updates to TikTok LIVE Studio or platform APIs may break TikRust without warning, and using unofficial clients may carry account restriction or policy risks. Use at your own discretion and risk.
@@ -22,14 +22,14 @@
 
 | Platform | Download |
 | --- | --- |
-| Windows 10/11 (64-bit) | [TikRust-Studio-v0.8.70-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.70/TikRust-Studio-v0.8.70-win64.zip) |
+| Windows 10/11 (64-bit) | [TikRust-Studio-v0.8.71-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.71/TikRust-Studio-v0.8.71-win64.zip) |
 | Linux | Coming soon |
 
 Check the [Releases](https://github.com/sergioregar/TikRust/releases) page for release notes, SHA-256 checksums, and older versions.
 
 ### Quick Start
 
-1. Download and extract [TikRust-Studio-v0.8.70-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.70/TikRust-Studio-v0.8.70-win64.zip).
+1. Download and extract [TikRust-Studio-v0.8.71-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.71/TikRust-Studio-v0.8.71-win64.zip).
 2. Run **`TikRust Studio.exe`**.
 3. *(Optional)* If you use **TikTok MediaSDK** engine mode (default, supports Android/iOS Mobile Cast), make sure official **TikTok LIVE Studio** is installed locally on your PC. You can also switch to **TikRust Engine (Standalone)** under **Settings -> System**.
 
@@ -49,7 +49,7 @@ Check the [Releases](https://github.com/sergioregar/TikRust/releases) page for r
 
 ## Feedback, Bug Reports & Community
 
-Since `v0.8.70` is still an early beta, bug reports and feature suggestions are welcome via:
+Since `v0.8.71` is still an early beta, bug reports and feature suggestions are welcome via:
 
 - **GitHub Issues:** [github.com/sergioregar/TikRust/issues](https://github.com/sergioregar/TikRust/issues)
 - **Discord:** [discord.gg/e2adn4Gb2](https://discord.gg/e2adn4Gb2)
