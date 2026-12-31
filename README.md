@@ -18,7 +18,7 @@
 3. **Unofficial third-party client.**  
    TikRust is an independent third-party client. It is not affiliated with, endorsed by, or supported by TikTok or ByteDance. Updates to TikTok LIVE Studio or platform APIs may break TikRust without warning, and using unofficial clients may carry account restriction or policy risks. Use at your own discretion and risk.
 
-## Download (100% Free)
+## Download
 
 | Platform | Download |
 | --- | --- |
