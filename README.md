@@ -23,15 +23,24 @@
 | Platform | Download |
 | --- | --- |
 | Windows 10/11 (64-bit) | [TikRust-Studio-v0.8.75-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.75/TikRust-Studio-v0.8.75-win64.zip) |
-| Linux | Coming soon |
+| Linux (x86_64 AppImage) | [TikRust-Studio-v0.8.75-x86_64.AppImage](https://github.com/sergioregar/TikRust/releases/download/v0.8.75/TikRust-Studio-v0.8.75-x86_64.AppImage) |
 
 Check the [Releases](https://github.com/sergioregar/TikRust/releases) page for release notes, SHA-256 checksums, and older versions.
 
 ### Quick Start
 
+**Windows**
 1. Download and extract [TikRust-Studio-v0.8.75-win64.zip](https://github.com/sergioregar/TikRust/releases/download/v0.8.75/TikRust-Studio-v0.8.75-win64.zip).
 2. Run **`TikRust Studio.exe`**.
 3. *(Optional)* If you use **TikTok MediaSDK** engine mode (default, supports Android/iOS Mobile Cast), make sure official **TikTok LIVE Studio** is installed locally on your PC. You can also switch to **TikRust Engine (Standalone)** under **Settings -> System**.
+
+**Linux (AppImage)**
+1. Download [TikRust-Studio-v0.8.75-x86_64.AppImage](https://github.com/sergioregar/TikRust/releases/download/v0.8.75/TikRust-Studio-v0.8.75-x86_64.AppImage).
+2. Make it executable and run it:
+   ```bash
+   chmod +x TikRust-Studio-v0.8.75-x86_64.AppImage
+   ./TikRust-Studio-v0.8.75-x86_64.AppImage
+   ```
 
 ## Highlights
 
@@ -43,7 +52,7 @@ Check the [Releases](https://github.com/sergioregar/TikRust/releases) page for r
 
 ## Requirements
 
-- **OS:** Windows 10 / 11 64-bit (`x86_64`) with a Direct3D 11 compatible GPU
+- **OS:** Windows 10 / 11 64-bit (`x86_64`) with a Direct3D 11 compatible GPU, or Linux 64-bit (`x86_64` AppImage)
 - **TikTok LIVE Studio:** Required only if using the **TikTok MediaSDK** engine mode (TikRust stages the required runtime components from your local installation and does not redistribute TikTok proprietary binaries)
 - **Account:** A TikTok account with approved [TikTok LIVE PC access](https://tiktok.com/falcon/live_g/live_access_pc_apply/result/index.html?id=GL6399433079641606942&lang=en-US)
 
